@@ -23,3 +23,8 @@
 * [Segment Partner: Website Optimizer](https://segment.com/integrations/visual-website-optimizer)
 * [Awesome Analytics](https://github.com/onurakpolat/awesome-analytics)
 * [GA Snippet](https://github.com/pirxpilot/ga)
+
+## Other References
+
+* [React Framer](https://github.com/koenbok/Framer/commit/3323d2a05d5fd511e263c8c7249431f3db2da952)
+* [Framer ES6](https://github.com/koenbok/Framer/tree/es6)
