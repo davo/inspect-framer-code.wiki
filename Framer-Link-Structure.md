@@ -24,7 +24,16 @@
 * [Awesome Analytics](https://github.com/onurakpolat/awesome-analytics)
 * [GA Snippet](https://github.com/pirxpilot/ga)
 
-## Other References
+## Other references about Framer, React& Webpack
 
-* [React Framer](https://github.com/koenbok/Framer/commit/3323d2a05d5fd511e263c8c7249431f3db2da952)
+* [React Framer](https://github.com/koenbok/Framer/commit/3323d2a05d5fd511e263c8c7249431f3db2da952) - [Webpack Config](https://github.com/dabbott/react-framer/blob/master/webpack.config.js)
 * [Framer ES6](https://github.com/koenbok/Framer/tree/es6)
+* [Prepack Webpack Plugin](https://github.com/gajus/prepack-webpack-plugin)
+* [ECMA Framer](https://github.com/andrewliebchen/ecma-framer)
+* [Framer Tween](https://github.com/emilwidlund/framer-tween)
+* [Framer Polyfills Refs](https://github.com/davo/Framer-Polyfills/wiki)
+* [Framer Webpack](https://github.com/bencallis1/framer-webpack)
+* [UX Framer Prototyping](https://github.com/piervix/ux-framer-prototyping)
+* [Framer Webpack](https://github.com/gbcdef/generator-framerjs-webpack-simple)
+* [Yeoman Framer.js Generator](https://github.com/gbcdef/generator-framerjs-webpack-simple)
+* [Framer Joystick](https://github.com/emilwidlund/framer-joystick)
