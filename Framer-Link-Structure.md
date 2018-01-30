@@ -38,3 +38,6 @@
 * [Yeoman Framer.js Generator](https://github.com/gbcdef/generator-framerjs-webpack-simple)
 * [Framer Joystick](https://github.com/emilwidlund/framer-joystick)
 * [Framer Webpack](https://github.com/Gavin-Gong/framer-webpack)
+* [Yeoman Framer Generator](https://github.com/jacobbubu/generator-framer-coffee)
+* [Generator Framer](https://github.com/andrewliebchen/generator-framer)
+* [Generator Framer](https://github.com/jbnicolai/generator-framer)
