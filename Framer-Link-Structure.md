@@ -24,6 +24,10 @@
 * [Awesome Analytics](https://github.com/onurakpolat/awesome-analytics)
 * [GA Snippet](https://github.com/pirxpilot/ga)
 
+## SEO Grace Opportunities
+
+* [HTML Meta Tags via JSON](https://github.com/rafaelrinaldi/html-meta-tags)
+
 ## Other references about Framer, React& Webpack
 
 * [React Framer](https://github.com/koenbok/Framer/commit/3323d2a05d5fd511e263c8c7249431f3db2da952) - [Webpack Config](https://github.com/dabbott/react-framer/blob/master/webpack.config.js)
