@@ -7,6 +7,11 @@
 * [iOS URL Schemes](https://github.com/phynet/iOS-URL-Schemes)
 * [Webkit App Banner](view-source:https://framer.cloud/zQrRA/)
 
+## Prototype Compatibility 
+
+* Sniffing version of the compiled Framer library.
+* Check is Vekter file is present.
+* Check code methods.
 
 ## GA Tracking Code Tweaks
 
