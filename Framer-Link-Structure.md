@@ -33,6 +33,10 @@
 
 * [HTML Meta Tags via JSON](https://github.com/rafaelrinaldi/html-meta-tags)
 
+## Analytics as a service
+
+* [Maze.design](https://maze.design/)
+
 ## Other references about Framer, React& Webpack
 
 * [React Framer](https://github.com/koenbok/Framer/commit/3323d2a05d5fd511e263c8c7249431f3db2da952) - [Webpack Config](https://github.com/dabbott/react-framer/blob/master/webpack.config.js)
