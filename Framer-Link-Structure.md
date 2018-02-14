@@ -15,6 +15,7 @@
 
 ## GA Tracking Code Tweaks
 
+* [Autotrack](https://github.com/googleanalytics/autotrack)
 * [User Opt Out](https://developers.google.com/analytics/devguides/collection/analyticsjs/user-opt-out)
 * [Multiple Trackers](https://developers.google.com/analytics/devguides/collection/analyticsjs/creating-trackers#working_with_multiple_trackers)
 * [Hidden GA Tips](https://www.bluecompass.com/blog/hidden-google-analytics-tips-youll-wish-youd-of-known-sooner)
