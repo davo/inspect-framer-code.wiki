@@ -10,8 +10,11 @@
 ## Prototype Compatibility 
 
 * Sniffing version of the compiled Framer library.
+* Version of Framer Studio.
 * Check is Vekter file is present.
-* Check code methods.
+* Check code smells / lint / eslint.
+* Check if are Components Present.
+* Output device information - Tap to copy on clipboard.
 
 ## GA Tracking Code Tweaks
 
