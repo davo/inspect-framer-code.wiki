@@ -33,7 +33,9 @@
 * [Awesome Analytics](https://github.com/onurakpolat/awesome-analytics)
 * [GA Snippet](https://github.com/pirxpilot/ga)
 
-## SEO Grace Opportunities
+## SEO Grace / Integration Opportunities
+
+* [Become an Embedly Provider](http://embed.ly/providers/new)
 
 * [HTML Meta Tags via JSON](https://github.com/rafaelrinaldi/html-meta-tags)
 
